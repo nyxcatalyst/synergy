@@ -1,0 +1,16 @@
+{
+  "name": "bitchord-muzo-addon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal BitChord/Eclipse addon for streaming Lossless & Hi-Res FLAC via Muzo Data (data.kouzu.in) on Cloudflare Workers or Node.js.",
+  "scripts": {
+    "test": "node --test",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "start": "node src/local-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

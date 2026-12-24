@@ -1,0 +1,11 @@
+name = "bitchord-muzo-addon"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Required secrets (set with `npx wrangler secret put <NAME>`):
+#   MUZO_API_KEY  - Your personal Muzo Data API key from https://data.kouzu.in/console
+#   ADDON_TOKEN   - Random secret path segment (e.g. `openssl rand -hex 16`)
+#
+# Optional plaintext vars:
+# [vars]
+# MUZO_CDNS = "https://broken-sunset-356a.veltrix620.workers.dev,https://calm-bread-1e03.muzom4andlossless.workers.dev,https://odd-frog-5512.antig9469.workers.dev"

@@ -1,0 +1,3 @@
+# Copy this file to .dev.vars for local wrangler dev (never commit .dev.vars).
+MUZO_API_KEY=muzo_live_replace_with_your_key
+ADDON_TOKEN=replace_with_random_hex_token
