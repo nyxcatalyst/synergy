@@ -13,7 +13,7 @@ A personal Cloudflare Worker (also runnable on Node.js 22+) that implements the 
 ## Deploy on Cloudflare Workers (Free Tier)
 
 ```bash
-cd bitchord-muzo-addon
+cd synergy
 
 # 1. Sign in to Cloudflare (opens browser)
 npx wrangler login
