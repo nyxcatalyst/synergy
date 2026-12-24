@@ -72,7 +72,7 @@ function toBase64Url(bytes) {
 async function importHmacKey(secret) {
   const digest = await crypto.subtle.digest(
     "SHA-256",
-    encoder.encode(`bitchord-muzo-link-key/v1\n${secret}`)
+    encoder.encode(`synergy-link-key/v1\n${secret}`)
   );
   return crypto.subtle.importKey(
     "raw",

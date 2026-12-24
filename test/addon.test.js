@@ -143,7 +143,8 @@ describe("Worker endpoints & contract", () => {
     const res = await worker.fetch(new Request(`${BASE}/manifest.json`), TEST_ENV);
     assert.equal(res.status, 200);
     const m = await res.json();
-    assert.equal(m.id, "in.kouzu.muzo.hires");
+    assert.equal(m.id, "app.synergy.hires");
+    assert.equal(m.name, "Synergy");
     assert.ok(m.resources.includes("search"));
     assert.ok(m.resources.includes("stream"));
     assert.ok(m.resources.includes("resolve"));

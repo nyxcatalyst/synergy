@@ -48,7 +48,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`BitChord Muzo addon listening on http://${HOST}:${PORT}`);
+  console.log(`Synergy BitChord addon listening on http://${HOST}:${PORT}`);
   console.log(`Manifest URL: http://${HOST}:${PORT}/<ADDON_TOKEN>/manifest.json`);
   console.log(`Health check: http://${HOST}:${PORT}/healthz`);
 });

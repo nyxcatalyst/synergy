@@ -15,8 +15,8 @@ import {
   verifyAudioLink,
 } from "./security.js";
 
-export const ADDON_ID = "in.kouzu.muzo.hires";
-export const ADDON_NAME = "Muzo Lossless & Hi-Res";
+export const ADDON_ID = "app.synergy.hires";
+export const ADDON_NAME = "Synergy";
 export const ADDON_VERSION = "1.0.0";
 
 const PASS_AUDIO_HEADERS = [
@@ -119,7 +119,7 @@ export function createWorker(options = {}) {
     if (segments.length === 1 && segments[0] === "healthz" && (method === "GET" || method === "HEAD")) {
       return json({
         ok: true,
-        service: "bitchord-muzo-addon",
+        service: "synergy",
         version: ADDON_VERSION,
         configured: Boolean(addonToken && apiKey),
       });

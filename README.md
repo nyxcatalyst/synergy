@@ -1,4 +1,4 @@
-# Muzo Lossless & Hi-Res — BitChord Addon
+# Synergy — BitChord Lossless & Hi-Res Addon
 
 A personal Cloudflare Worker (also runnable on Node.js 22+) that implements the **BitChord / Eclipse** addon specification (`manifest.json`, `search`, `resolve`, `stream`, `audio`, `usage`) backed by **Muzo Data** (`data.kouzu.in`).
 
@@ -31,16 +31,16 @@ npx wrangler secret put ADDON_TOKEN
 npx wrangler deploy
 ```
 
-Wrangler will print your worker URL, e.g. `https://bitchord-muzo-addon.<your-subdomain>.workers.dev`.
+Wrangler will print your worker URL, e.g. `https://synergy.<your-subdomain>.workers.dev`.
 
 ## Connect to BitChord
 
 1. Open BitChord → **Settings → Sources → Add an addon**.
 2. Paste:
    ```text
-   https://bitchord-muzo-addon.<your-subdomain>.workers.dev/<ADDON_TOKEN>/manifest.json
+   https://synergy.<your-subdomain>.workers.dev/<ADDON_TOKEN>/manifest.json
    ```
-3. Tap **Test**, save, and move **Muzo Lossless & Hi-Res** to the top of your source order.
+3. Tap **Test**, save, and move **Synergy** to the top of your source order.
 4. Set **Settings → Audio quality** to **Lossless** (or **Hi-Res Lossless** if available on your device/DAC).
 
 ## Endpoints

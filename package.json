@@ -1,9 +1,9 @@
 {
-  "name": "bitchord-muzo-addon",
+  "name": "synergy",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Personal BitChord/Eclipse addon for streaming Lossless & Hi-Res FLAC via Muzo Data (data.kouzu.in) on Cloudflare Workers or Node.js.",
+  "description": "Synergy — personal BitChord/Eclipse addon for streaming Lossless & Hi-Res FLAC via Muzo Data (data.kouzu.in) on Cloudflare Workers or Node.js.",
   "scripts": {
     "test": "node --test",
     "dev": "npx wrangler dev",
