@@ -128,6 +128,10 @@ describe("Worker endpoints & contract", () => {
     assert.equal(hBody.configured, true);
     assert.ok(!JSON.stringify(hBody).includes(TEST_KEY));
 
+    const healthAlias = await worker.fetch(new Request(`${ORIGIN}/health`), TEST_ENV);
+    assert.equal(healthAlias.status, 200);
+    assert.deepEqual(await healthAlias.json(), hBody);
+
     const badToken = await worker.fetch(new Request(`${ORIGIN}/wrong/manifest.json`), TEST_ENV);
     assert.equal(badToken.status, 404);
 

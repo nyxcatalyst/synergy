@@ -116,7 +116,11 @@ export function createWorker(options = {}) {
     const configuredCdns = parseConfiguredCdns(env.MUZO_CDNS);
 
     // Public lightweight liveness endpoint (reveals no secrets, costs 0 quota).
-    if (segments.length === 1 && segments[0] === "healthz" && (method === "GET" || method === "HEAD")) {
+    if (
+      segments.length === 1 &&
+      (segments[0] === "healthz" || segments[0] === "health") &&
+      (method === "GET" || method === "HEAD")
+    ) {
       return json({
         ok: true,
         service: "synergy",
